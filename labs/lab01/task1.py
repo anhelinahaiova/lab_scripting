@@ -7,8 +7,16 @@ from collections import Counter
 from shared.student import STUDENT_NAME, VARIANT_NUMBER
 
 PASSWORDS = [
-    "UserPass1!", "temp", "Cyber$ecur1ty", "guest", "P0w3rful@Pass",
-    "login", "Defens3#2023", "abc123", "Elit3@Secur", "demo",
+    "UserPass1!",
+    "temp",
+    "Cyber$ecur1ty",
+    "guest",
+    "P0w3rful@Pass",
+    "login",
+    "Defens3#2023",
+    "abc123",
+    "Elit3@Secur",
+    "demo",
 ]
 CRITERIA = {
     "min_length": 9,

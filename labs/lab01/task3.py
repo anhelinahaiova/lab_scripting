@@ -43,9 +43,7 @@ def generate_hash(password: str, salt: str = "00000") -> str:
     if not password or not salt:
         raise ValueError("Пароль і сіль не можуть бути порожніми")
     if len(password) < MIN_PASSWORD_LENGTH:
-        raise ValidationError(
-            f"Пароль коротший за {MIN_PASSWORD_LENGTH} символів"
-        )
+        raise ValidationError(f"Пароль коротший за {MIN_PASSWORD_LENGTH} символів")
     data = (password + salt).encode("utf-8")
     return hashlib.new(HASH_ALGORITHM, data).hexdigest()
 
@@ -139,9 +137,7 @@ def log_event(func):
                     "event": "login",
                     "user": username,
                     "result": result,
-                    "timestamp": datetime.now().strftime(
-                        "%Y-%m-%d %H:%M:%S"
-                    ),
+                    "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
                     "args": [],
                     "kwargs": {},
                 }
